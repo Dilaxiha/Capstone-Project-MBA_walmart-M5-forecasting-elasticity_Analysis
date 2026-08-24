@@ -1,0 +1,154 @@
+
+## 🔹 **Slide 1: Title** SHAP for
+“Good morning, Dr. Jensen.
+
+Today i will walk you through My research, titled ‘Machine Learning and Time Series–Based Hierarchical Demand Forecasting and Price Sensitivity Analysis in Retail using the M5 Walmart Dataset,’ focuses on improving how retailers forecast demand and make pricing decisions.
+
+In simple terms, I try to answer two key questions:
+How can we generate accurate and consistent forecasts across different levels of the business…
+and how much does price actually influence customer demand?
+
+
+## 🔹 **Slide 2: Background & Problem**
+
+To begin with, Retail demand forecasting is quite complex, especially due to the deep hierarchical structure highlighted in the M5 Forecasting Competition.
+
+We need to forecast at multiple levels—from individual items up to total sales—and these levels are often inconsistent.
+
+At the same time, demand is intermittent, with many zero-sales periods, which makes prediction more difficult.
+
+Because of this, forecast errors can lead to stockouts or excess inventory.
+
+Also, traditional models often ignore price effects, even though pricing is critical for decision-making Because most traditional models are based only on past sales data, they don’t include price as a variable, so they miss how pricing affects demand.”
+
+
+
+## 🔹 **Slide 3: Objective**
+
+The main objective of this study is to improve retail demand forecasting by combining advanced machine learning models, hierarchical forecasting, and price sensitivity analysis.
+
+To guide this, I focused on four key research questions.
+
+First, which model provides the most accurate forecasts, especially for intermittent demand in the selected M5 Forecasting Competition dataset?
+
+Second, how effective is the bottom-up approach in producing consistent forecasts across different levels—such as item-store, category, state, and total levels?
+
+Third, what is the price elasticity of demand using a log-log model, and how sensitive is demand to price changes?
+
+And finally, how can these insights be used to improve pricing and inventory management strategies in retail?”
+
+
+
+## 🔹 **Slide 4: Data Selection**
+
+For this study, I used data from the M5 Forecasting Competition.
+
+Instead of using the full dataset, I selected a strategic subset of 90 items—30 each from Foods, Hobbies, and Household categories—across three states: California, Texas, and Wisconsin.
+
+This selection ensures a balanced representation, allowing me to test the models on both stable demand, like food items, and more volatile demand, such as hobbies.
+
+The dataset covers 1,913 days of daily sales along with pricing data, which helps capture long-term patterns and seasonality.
+
+---
+
+## 🔹 **Slide 5: EDA Insights**
+
+“From the exploratory data analysis, a few key patterns stood out.
+
+First, sales increase significantly during SNAP benefit days, which shows that external factors play a major role.
+
+Second, weekends consistently show higher demand across all states.
+
+And third, some categories have a high number of zero-sales days, which makes the data sparse and requires more advanced modeling techniques.”
+
+---
+
+## 🔹 **Slide 6: Graphs**
+
+This figure shows sales at different levels.
+
+At the aggregate level, sales are smooth with clear weekly patterns.
+At the category level, Foods dominate, while others are more stable.
+At the item level, demand becomes highly irregular with many zero-sales days.
+
+So overall, volatility increases as we go deeper, making item-level forecasting more challenging
+---
+
+## 🔹 **Slide 7: Methodology**
+
+The weighted ensemble model was the best-performing approach, consistently outperforming all individual models.
+
+It achieved strong predictive accuracy, with an MAE of 3.84, RMSE of 6.49, and an R-squared of 0.736.
+
+The main reason for this performance is that it combines the strengths of gradient boosting, Random Forest, and the hurdle model, leading to more balanced and stable predictions.”
+
+---
+
+## 🔹 **Slide 8: Results (IMPORTANT – Speak confidently)**
+
+The weighted ensemble model was the best-performing approach, consistently outperforming all individual models.
+
+It achieved strong predictive accuracy, with an MAE of 3.84, RMSE of 6.49, and an R-squared of 0.736.
+
+The main reason for the slight improved performance is that it combines the strengths of gradient boosting, Random Forest, and the hurdle model, leading to more balanced and stable predictions.”
+
+---
+
+## 🔹 **Slide 9: Hierarchical Forecasting**
+
+used a bottom-up forecasting approach where demand is first predicted at the item–store level using the weighted ensemble model.
+
+These forecasts are then aggregated step by step to get category, department, and store-level demand.
+
+This ensures structural consistency, meaning all higher-level totals perfectly align with the lower-level forecasts.
+
+As a result, it provides a single, consistent view of demand, improving transparency and decision-making across all management levels.”
+
+---
+
+## 🔹 **Slide 10: Price Sensitivity**
+
+I used a log-log regression model to estimate price elasticity of demand.
+
+The average PED was 0.304, which indicates that demand is inelastic—meaning price changes have only a small effect on sales.
+
+This is also supported by a very low correlation of 0.12 and a low R-squared of 0.04.
+
+Overall, it shows that demand is driven more by factors like seasonality, promotions, and consumption patterns rather than price changes.
+
+
+
+## 🔹 **Slide 11: Simulation**
+
+I tested 4 pricing scenarios to understand demand response.
+
+In the first case, a 25% price drop led to only a 4.41% decrease in revenue, showing that deep discounts don’t significantly boost demand.
+
+In the second case, a 25% price increase resulted in almost no volume loss.
+
+Overall, this suggests strong pricing power, meaning retailers should focus more on availability during peak demand periods rather than aggressive discounting.---
+
+## 🔹 **Slide 12: Conclusion**
+
+“To conclude, the key finding of this study is that demand is mainly driven by seasonality and behavioral factors like payday cycles and SNAP effects, while price has a relatively weak influence on sales due to inelastic demand.
+
+The results also show that machine learning ensemble models provide a more accurate and consistent way to forecast complex retail hierarchies.
+
+Based on this, I recommend moving away from manual or spreadsheet-based forecasting toward automated machine learning pipelines that integrate demand and price signals into inventory decisions.
+
+In the future, these systems can be further improved by incorporating real-time external factors such as promotions, weather, and competitor activity to enhance scalability and decision-making.”
+
+
+
+## 🔹 **Slide 13: References**
+
+“These are the main references used to support this research.”
+
+---
+
+## 🔹 **Slide 14: Thank You**
+
+That concludes my presentation.
+
+Thank you for your time and attention, Dr. Jensen.
+

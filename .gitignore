@@ -1,0 +1,13 @@
+# Environment & Secrets
+.env
+*.env
+
+# Python & Notebook Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data & System
+*.csv
+.DS_Store
+Thumbs.db
